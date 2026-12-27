@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Divya Makeover</title>
+<meta name="claude:search" content="Website for Divya Makeover, a freelance makeup artist in Gurgaon. See bridal, party and groom makeup photos and videos, browse services, and send a booking enquiry on WhatsApp.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Marcellus&family=Mulish:wght@400;600;700&family=Parisienne&display=swap">
+<style>
+/* layout: arched hero, then video reel strip, services list, photo grid, booking */
+:root{color-scheme:dark;--bg:#190d11;--panel:#2a141b;--wine:#6e1425;--fg:#f8ece6;--mute:#cdb0ab;--rose:#e8ae98;--gold:#dcb46c;--line:#dcb46c40;
+--d:"Marcellus",Georgia,serif;--b:"Mulish",system-ui,sans-serif;--s:"Parisienne",cursive}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--fg);font:16px/1.65 var(--b)}
+.w{max-width:1120px;margin:auto;padding-left:max(18px,env(safe-area-inset-left,0px));padding-right:max(18px,env(safe-area-inset-right,0px))}
+h1,h2,h3{font-family:var(--d);font-weight:400;line-height:1.15;margin:0;text-wrap:balance}
+h2{font-size:clamp(1.9rem,4.5vw,2.8rem);color:var(--rose)}
+a{color:var(--gold)}:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+nav .w{display:flex;justify-content:space-between;align-items:center;gap:12px;padding-block:10px;flex-wrap:wrap}
+nav b{font:400 1.25rem var(--d);letter-spacing:.06em;color:var(--rose)}
+nav div{display:flex;gap:18px;flex-wrap:wrap}nav a{text-decoration:none;color:var(--fg);font-size:.92rem}
+.hero{display:grid;grid-template-columns:1.15fr .85fr;gap:48px;align-items:center;padding-block:56px}
+.hero>*{min-width:0}
+h1{font-size:clamp(3rem,9vw,6.2rem);color:var(--rose);letter-spacing:.02em}
+.tag{font:clamp(1.6rem,3.5vw,2.3rem)/1.3 var(--s);color:var(--gold);margin:14px 0}
+.arch{border-radius:999px 999px 8px 8px;border:1px solid var(--gold);padding:10px}
+.arch img{display:block;width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:999px 999px 4px 4px}
+.btns{display:flex;gap:12px;flex-wrap:wrap;margin-top:22px}
+.btn{display:inline-block;border:1px solid var(--gold);border-radius:40px;padding:12px 24px;text-decoration:none;font:700 .95rem var(--b);color:var(--gold);background:none;cursor:pointer}
+.btn.p{background:var(--gold);color:var(--bg)}
+.offer{background:var(--wine);text-align:center;border-block:1px solid var(--gold)}
+.offer .w{padding-block:18px;display:flex;justify-content:center;align-items:center;gap:8px 22px;flex-wrap:wrap}
+.offer strong{font:400 2.2rem var(--d);color:var(--gold)}
+section{padding-block:64px 0;scroll-margin-top:60px}
+.sub{color:var(--mute);margin:8px 0 26px;max-width:60ch}
+.reel{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:14px}
+.reel figure{flex:0 0 min(240px,70%);scroll-snap-align:start;margin:0}
+video{width:100%;aspect-ratio:9/16;object-fit:cover;border-radius:14px;background:#000;display:block}
+figcaption{color:var(--mute);font-size:.88rem;padding-top:8px}
+ul{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,440px),1fr));column-gap:40px}
+li{display:flex;gap:16px;align-items:center;padding:16px 0;border-bottom:1px solid var(--line)}
+li img{width:64px;height:84px;object-fit:cover;object-position:top;border-radius:40px 40px 4px 4px;flex:none}
+li div{flex:1;min-width:0}h3{font-size:1.25rem}li p{margin:4px 0 0;color:var(--mute);font-size:.92rem}
+li a{font-size:.85rem;font-weight:700;white-space:nowrap}
+.gal{columns:4 220px;column-gap:14px}.gal figure{break-inside:avoid;margin:0 0 16px}
+.gal button{border:0;padding:0;background:none;cursor:zoom-in;display:block;width:100%}.gal img{width:100%;display:block;border-radius:10px}
+dialog{border:0;padding:0;background:none;max-width:94vw;color:var(--fg);text-align:center}dialog::backdrop{background:#000d}
+dialog img{max-width:94vw;max-height:80vh;display:block;margin:0 auto 12px}
+.book{display:grid;grid-template-columns:1fr 1fr;gap:40px;background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:clamp(20px,4vw,44px)}
+.book>*{min-width:0}form{display:grid;gap:12px}label{display:grid;gap:4px;font-size:.85rem;color:var(--mute)}
+input,select{width:100%;font:inherit;padding:11px 12px;border-radius:8px;border:1px solid var(--line);background:var(--bg);color:var(--fg)}
+.num{font:400 2rem var(--d);color:var(--gold);user-select:all;margin:14px 0 0}
+footer{margin-top:64px;border-top:1px solid var(--line);color:var(--mute);font-size:.9rem}footer .w{padding-block:28px 90px}
+.fab{position:fixed;right:calc(16px + env(safe-area-inset-right,0px));bottom:calc(16px + env(safe-area-inset-bottom,0px));box-shadow:0 6px 20px #0008}
+@media(max-width:760px){.hero,.book{grid-template-columns:1fr}.hero{gap:32px;padding-block:32px}nav div{gap:14px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+<style>body{margin:0}img{max-width:100%}</style>
+</head>
+<body>
+<nav><div class="w"><b>Divya Makeover</b><div><a href="#work">Videos</a><a href="#services">Services</a><a href="#photos">Photos</a><a href="#book">Book</a><a href="https://share.google/g0uYLsi6iHMqLtXUC" target="_blank" rel="noopener">Google</a></div></div></nav>
+<header class="w hero"><div>
+<p style="margin:0;color:var(--mute)">Professional freelance makeup artist, Gurgaon</p>
+<h1>Divya Makeover</h1>
+<p class="tag">Transforming your look, anywhere in India!</p>
+<p class="sub">Bridal, reception, engagement, party and groom makeup with hairstyling.</p>
+<div class="btns"><a class="btn p" href="https://wa.me/916386930961?text=Hi%20Divya%2C%20I%27d%20like%20to%20book%20a%20makeup%20appointment." target="_blank" rel="noopener">Book on WhatsApp</a><a class="btn" href="#work">Watch the work</a></div>
+</div><div class="arch"><img src="bride-green.jpg" alt="Bridal makeup by Divya Makeover"></div></header>
+<div class="offer"><div class="w"><strong>20% off</strong><span>on makeup bookings. Mention this offer when you message.</span></div></div>
+<main class="w">
+<section id="work"><h2>See the transformations</h2><p class="sub">Swipe sideways and tap play.</p><div class="reel"><figure><video src="v-bridal.mp4" poster="v-bridal.jpg" controls playsinline preload="none" aria-label="Bridal transformation"></video><figcaption>Bridal transformation</figcaption></figure><figure><video src="v-green.mp4" poster="v-green.jpg" controls playsinline preload="none" aria-label="Green and red bridal"></video><figcaption>Green and red bridal</figcaption></figure><figure><video src="v-maroon.mp4" poster="v-maroon.jpg" controls playsinline preload="none" aria-label="Maroon bride, before and after"></video><figcaption>Maroon bride, before and after</figcaption></figure><figure><video src="v-red.mp4" poster="v-red.jpg" controls playsinline preload="none" aria-label="Red bridal close-up"></video><figcaption>Red bridal close-up</figcaption></figure><figure><video src="v-engage.mp4" poster="v-engage.jpg" controls playsinline preload="none" aria-label="Occasion makeup"></video><figcaption>Occasion makeup</figcaption></figure><figure><video src="v-party.mp4" poster="v-party.jpg" controls playsinline preload="none" aria-label="Soft glam and curls"></video><figcaption>Soft glam and curls</figcaption></figure><figure><video src="v-hair.mp4" poster="v-hair.jpg" controls playsinline preload="none" aria-label="Hairstyling"></video><figcaption>Hairstyling</figcaption></figure><figure><video src="v-clients.mp4" poster="v-clients.jpg" controls playsinline preload="none" aria-label="Happy clients"></video><figcaption>Happy clients</figcaption></figure></div></section>
+<section id="services"><h2>Services</h2><p class="sub">Tap "Ask price" to get a quote for your date and city.</p><ul><li><img src="bride-red.jpg" alt="" loading="lazy"><div><h3>Bridal makeup</h3><p>The full wedding-day look, with hair, dupatta and jewellery set.</p></div><a href="https://wa.me/916386930961?text=Hi%20Divya%2C%20I%20would%20like%20to%20ask%20about%20bridal%20makeup." target="_blank" rel="noopener" aria-label="Ask about Bridal makeup">Ask price</a></li><li><img src="bride-pink.jpg" alt="" loading="lazy"><div><h3>Reception makeup</h3><p>A fresh evening look for the celebration after the pheras.</p></div><a href="https://wa.me/916386930961?text=Hi%20Divya%2C%20I%20would%20like%20to%20ask%20about%20reception%20makeup." target="_blank" rel="noopener" aria-label="Ask about Reception makeup">Ask price</a></li><li><img src="saree-red.jpg" alt="" loading="lazy"><div><h3>Engagement makeup</h3><p>Soft, camera-ready makeup for the ring ceremony.</p></div><a href="https://wa.me/916386930961?text=Hi%20Divya%2C%20I%20would%20like%20to%20ask%20about%20engagement%20makeup." target="_blank" rel="noopener" aria-label="Ask about Engagement makeup">Ask price</a></li><li><img src="party-black.jpg" alt="" loading="lazy"><div><h3>Party makeup</h3><p>Smoky eyes, bold lips and styling for your night out.</p></div><a href="https://wa.me/916386930961?text=Hi%20Divya%2C%20I%20would%20like%20to%20ask%20about%20party%20makeup." target="_blank" rel="noopener" aria-label="Ask about Party makeup">Ask price</a></li><li><img src="bride-green.jpg" alt="" loading="lazy"><div><h3>HD makeup</h3><p>A fine, even finish that holds up in close-up photos and video.</p></div><a href="https://wa.me/916386930961?text=Hi%20Divya%2C%20I%20would%20like%20to%20ask%20about%20hd%20makeup." target="_blank" rel="noopener" aria-label="Ask about HD makeup">Ask price</a></li><li><img src="bride-bengali.jpg" alt="" loading="lazy"><div><h3>Makeup and hairstyle</h3><p>All types of makeup, curls, braids, buns and hair accessories.</p></div><a href="https://wa.me/916386930961?text=Hi%20Divya%2C%20I%20would%20like%20to%20ask%20about%20makeup%20and%20hairstyle." target="_blank" rel="noopener" aria-label="Ask about Makeup and hairstyle">Ask price</a></li><li><img src="groom.jpg" alt="" loading="lazy"><div><h3>Groom makeup</h3><p>A natural, clean finish so you look rested in every photo.</p></div><a href="https://wa.me/916386930961?text=Hi%20Divya%2C%20I%20would%20like%20to%20ask%20about%20groom%20makeup." target="_blank" rel="noopener" aria-label="Ask about Groom makeup">Ask price</a></li></ul></section>
+<section id="photos"><h2>Photo gallery</h2><p class="sub">Tap a photo to see it larger.</p><div class="gal"><figure><button type="button" data-full="bride-green.jpg" aria-label="Enlarge: Bridal look in green with gold glitter eyes"><img src="bride-green.jpg" alt="Bridal look in green with gold glitter eyes" loading="lazy"></button><figcaption>Bridal</figcaption></figure><figure><button type="button" data-full="couple.jpg" aria-label="Enlarge: Bride and groom with rose garlands"><img src="couple.jpg" alt="Bride and groom with rose garlands" loading="lazy"></button><figcaption>Wedding day</figcaption></figure><figure><button type="button" data-full="bride-bengali.jpg" aria-label="Enlarge: Bengali bridal look with forehead art"><img src="bride-bengali.jpg" alt="Bengali bridal look with forehead art" loading="lazy"></button><figcaption>Bengali bride</figcaption></figure><figure><button type="button" data-full="party-black.jpg" aria-label="Enlarge: Party look in black with silver eye makeup"><img src="party-black.jpg" alt="Party look in black with silver eye makeup" loading="lazy"></button><figcaption>Party</figcaption></figure><figure><button type="button" data-full="bride-pink.jpg" aria-label="Enlarge: Bridal look in pink lehenga"><img src="bride-pink.jpg" alt="Bridal look in pink lehenga" loading="lazy"></button><figcaption>Bridal</figcaption></figure><figure><button type="button" data-full="bride-red.jpg" aria-label="Enlarge: Bride in red lehenga"><img src="bride-red.jpg" alt="Bride in red lehenga" loading="lazy"></button><figcaption>Bridal</figcaption></figure><figure><button type="button" data-full="saree-red.jpg" aria-label="Enlarge: Red saree look with smoky eyes"><img src="saree-red.jpg" alt="Red saree look with smoky eyes" loading="lazy"></button><figcaption>Saree look</figcaption></figure><figure><button type="button" data-full="groom.jpg" aria-label="Enlarge: Groom in an ivory sherwani"><img src="groom.jpg" alt="Groom in an ivory sherwani" loading="lazy"></button><figcaption>Groom</figcaption></figure></div></section>
+<section id="book"><div class="book"><div><h2>Book your date</h2><p class="sub">Fill in your details, then send the ready message on WhatsApp. You can also call or DM.</p>
+<p class="num">+91 63869 30961</p><div class="btns" style="margin-top:8px"><a class="btn" href="tel:+916386930961">Call</a><button class="btn" type="button" id="copy">Copy number</button></div>
+<p>N17C, M3M Smartworld Gems, Gurgaon</p><p><a class="btn" href="https://share.google/g0uYLsi6iHMqLtXUC" target="_blank" rel="noopener">View us on Google</a></p>
+<p>Instagram: <a href="https://www.instagram.com/divyagautam_makeover96/" target="_blank" rel="noopener">@divyagautam_makeover96</a><br><a href="https://www.instagram.com/divyamakeover2606/" target="_blank" rel="noopener">@divyamakeover2606</a></p></div>
+<form id="f"><label>Your name<input id="n" autocomplete="name"></label><label>Service<select id="s"><option>Bridal makeup</option><option>Reception makeup</option><option>Engagement makeup</option><option>Party makeup</option><option>HD makeup</option><option>Makeup and hairstyle</option><option>Groom makeup</option></select></label><label>Event date<input id="dt" type="date"></label><label>City and venue<input id="c"></label>
+<a class="btn p" id="send" href="https://wa.me/916386930961?text=Hi%20Divya%2C%20I%27d%20like%20to%20book%20a%20makeup%20appointment." target="_blank" rel="noopener" style="text-align:center">Send on WhatsApp</a></form></div></section>
+</main>
+<footer><div class="w">Divya Makeover, Gurgaon. Available anywhere in India. <a href="https://share.google/g0uYLsi6iHMqLtXUC" target="_blank" rel="noopener">Google Business Profile</a></div></footer>
+<a class="btn p fab" href="https://wa.me/916386930961?text=Hi%20Divya%2C%20I%27d%20like%20to%20book%20a%20makeup%20appointment." target="_blank" rel="noopener">WhatsApp</a>
+<dialog id="lb"><img alt=""><button class="btn" type="button">Close</button></dialog>
+<script>
+(function(){
+var $=function(i){return document.getElementById(i)};
+function upd(){var t="Hi Divya, I'd like to book "+$("s").value.toLowerCase()+".";
+if($("n").value)t+="\nName: "+$("n").value;if($("dt").value)t+="\nDate: "+$("dt").value;if($("c").value)t+="\nVenue: "+$("c").value;
+$("send").href="https://wa.me/916386930961?text="+encodeURIComponent(t)}
+$("f").addEventListener("input",upd);$("f").addEventListener("change",upd);$("f").addEventListener("submit",function(e){e.preventDefault()});upd();
+$("copy").onclick=function(){var b=this;function sel(){getSelection().selectAllChildren(document.querySelector(".num"));b.textContent="Number selected"}
+try{navigator.clipboard.writeText("+916386930961").then(function(){b.textContent="Copied"},sel)}catch(e){sel()}};
+var lb=$("lb");document.querySelectorAll("[data-full]").forEach(function(b){b.onclick=function(){var i=lb.querySelector("img");i.src=b.dataset.full;i.alt=b.querySelector("img").alt;lb.showModal()}});
+lb.onclick=function(e){if(e.target.tagName!=="IMG")lb.close()};
+document.addEventListener("play",function(e){document.querySelectorAll("video").forEach(function(v){if(v!==e.target)v.pause()})},true);
+})();
+</script>
+</body>
+</html>
